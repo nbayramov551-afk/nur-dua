@@ -1,0 +1,12 @@
+build/
+*.apk
+*.idsig
+*.keystore
+*.jks
+android-sdk/
+.gradle/
+local.properties
+.env
+*token*
+*secret*
+*password*
